@@ -1,0 +1,26 @@
+import type { BagraTheme } from '@bagrajs/core';
+
+export const strangerThemeDimensionX: BagraTheme = {
+  name: 'stranger-theme-dimension-x',
+  displayName: 'Stranger Theme Dimension X',
+  variant: 'dark',
+  author: 'Stranger Theme (https://github.com/stranger-theme/stranger-theme)',
+  colors: {
+    base00: '#1e1a1a',
+    base01: '#322e2e',
+    base02: '#523535',
+    base03: '#9a7c7c',
+    base04: '#b8a5a5',
+    base05: '#e8d5d5',
+    base06: '#f4e1e1',
+    base07: '#ffffff',
+    base08: '#ff6b6b',
+    base09: '#ff6b6b',
+    base0A: '#d19a66',
+    base0B: '#8fae7e',
+    base0C: '#7fb5b0',
+    base0D: '#c678dd',
+    base0E: '#ff55aa',
+    base0F: '#d74343',
+  },
+};

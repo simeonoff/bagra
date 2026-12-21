@@ -1,0 +1,26 @@
+import type { BagraTheme } from '@bagrajs/core';
+
+export const strangerThemeUpsideDown: BagraTheme = {
+  name: 'stranger-theme-upside-down',
+  displayName: 'Stranger Theme Upside Down',
+  variant: 'dark',
+  author: 'Stranger Theme (https://github.com/stranger-theme/stranger-theme)',
+  colors: {
+    base00: '#0d1117',
+    base01: '#21252b',
+    base02: '#2a3c4a',
+    base03: '#7a8495',
+    base04: '#c8c8c2',
+    base05: '#f8f8f2',
+    base06: '#fffffe',
+    base07: '#ffffff',
+    base08: '#e06c75',
+    base09: '#d19a66',
+    base0A: '#e5c07b',
+    base0B: '#98c379',
+    base0C: '#56b6c2',
+    base0D: '#61afef',
+    base0E: '#c678dd',
+    base0F: '#a9723e',
+  },
+};
